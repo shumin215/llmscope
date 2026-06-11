@@ -1,4 +1,4 @@
-# Test Specification: LLM Inference Memory Access Pattern Analyzer
+# Test Specification: LLMScope
 
 ## Test Strategy
 

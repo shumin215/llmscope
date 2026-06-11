@@ -1,5 +1,7 @@
 # Architecture
 
+This document defines the V1 architecture for **LLMScope**.
+
 ## System Context
 
 The system runs locally in WSL2 and serves a browser UI. Profiling tools produce

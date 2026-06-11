@@ -1,4 +1,4 @@
-# Deep Interview Summary: LLM Inference Memory Access Pattern
+# Deep Interview Summary: LLMScope
 
 ## Metadata
 
@@ -14,6 +14,8 @@
 Build a web-based integrated analysis environment that helps a human analyst
 understand memory access behavior during local LLM inference and identify likely
 cache or memory-bandwidth bottlenecks.
+
+The product name selected after the interview is **LLMScope**.
 
 ## Interview Decisions
 

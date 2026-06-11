@@ -1,4 +1,4 @@
-# PRD: LLM Inference Memory Access Pattern Analyzer
+# PRD: LLMScope
 
 ## Problem
 

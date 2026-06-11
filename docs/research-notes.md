@@ -1,5 +1,7 @@
 # Research Notes
 
+These findings inform the implementation plan for **LLMScope**.
+
 Research checked on June 11, 2026. Version numbers are planning references and
 must be revalidated when implementation begins in WSL2.
 

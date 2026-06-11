@@ -1,4 +1,4 @@
-# LLM Inference Memory Access Pattern Analyzer
+# LLMScope
 
 Planning repository for a browser-based environment that correlates local LLM
 inference activity from model layers down to GPU memory and cache statistics.

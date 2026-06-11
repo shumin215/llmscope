@@ -1,4 +1,4 @@
-# Execution-Ready Specification: LLM Inference Memory Access Pattern Analyzer
+# Execution-Ready Specification: LLMScope
 
 ## Metadata
 
@@ -15,6 +15,8 @@
 Create an integrated, browser-accessible analysis environment that helps a
 human analyst inspect memory access behavior during local LLM inference and
 identify likely cache and memory-bandwidth bottlenecks.
+
+The product name is **LLMScope**.
 
 ## Desired Outcome
 

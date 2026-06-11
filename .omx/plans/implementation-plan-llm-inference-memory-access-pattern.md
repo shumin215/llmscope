@@ -2,7 +2,7 @@
 
 ## Outcome
 
-Prepare and implement a WSL2-local profiling and visualization platform that
+Prepare and implement **LLMScope**, a WSL2-local profiling and visualization platform that
 correlates PyTorch/Hugging Face inference activity with GPU memory-system
 evidence while preserving uncertainty and provenance.
 
